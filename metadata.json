@@ -1,0 +1,6 @@
+{
+  "name": "Vizit",
+  "description": "Smart Field Force Management - Next-generation enterprise mobility platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
